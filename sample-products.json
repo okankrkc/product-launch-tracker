@@ -1,0 +1,1444 @@
+[
+ {
+  "id": "demo-001",
+  "ad": "Seramik Kupa, Mavi",
+  "stok": "DMO-101",
+  "barkod": [
+   "DEMO100000"
+  ],
+  "kat": "Mutfak",
+  "renk": "Mavi",
+  "adet": 750,
+  "ekl": 0,
+  "st": 1,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    0,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    0,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    0,
+    "not",
+    "Numune onaylandı"
+   ]
+  ]
+ },
+ {
+  "id": "demo-002",
+  "ad": "Masa Lambası, Gri",
+  "stok": "DMO-102",
+  "barkod": [
+   "DEMO100001"
+  ],
+  "kat": "Aydınlatma",
+  "renk": "Gri",
+  "adet": 250,
+  "ekl": 1,
+  "st": 1,
+  "talep": false,
+  "vis": [
+   [
+    1,
+    1,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    1,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-003",
+  "ad": "Keten Defter, Bordo",
+  "stok": "DMO-103",
+  "barkod": [
+   "DEMO100002"
+  ],
+  "kat": "Kırtasiye",
+  "renk": "Bordo",
+  "adet": 250,
+  "ekl": 10,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    10,
+    2
+   ],
+   [
+    2,
+    2,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    10,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    6,
+    "not",
+    "Paket fotoğrafı eksik"
+   ]
+  ]
+ },
+ {
+  "id": "demo-004",
+  "ad": "Bez Çanta, Yeşil",
+  "stok": "DMO-104",
+  "barkod": [
+   "DEMO100003"
+  ],
+  "kat": "Aksesuar",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 9,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    9,
+    4
+   ],
+   [
+    2,
+    4,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    9,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    5,
+    "not",
+    "Açıklama metni hazır"
+   ]
+  ]
+ },
+ {
+  "id": "demo-005",
+  "ad": "Çelik Termos, Siyah",
+  "stok": "DMO-105",
+  "barkod": [
+   "DEMO100004"
+  ],
+  "kat": "Mutfak",
+  "renk": "Siyah",
+  "adet": 250,
+  "ekl": 12,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    12,
+    11
+   ],
+   [
+    2,
+    11,
+    7
+   ],
+   [
+    3,
+    7,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    12,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ],
+  "sorun": "Çekim numunesi hasarlı geldi"
+ },
+ {
+  "id": "demo-006",
+  "ad": "Duvar Saati, Krem",
+  "stok": "DMO-106",
+  "barkod": [
+   "DEMO100005"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Krem",
+  "adet": 250,
+  "ekl": 11,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    11,
+    10
+   ],
+   [
+    2,
+    10,
+    3
+   ],
+   [
+    3,
+    3,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    11,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    9,
+    "not",
+    "Numune onaylandı"
+   ]
+  ]
+ },
+ {
+  "id": "demo-007",
+  "ad": "Ahşap Tepsi, Mavi",
+  "stok": "DMO-107",
+  "barkod": [
+   "DEMO100006"
+  ],
+  "kat": "Mutfak",
+  "renk": "Mavi",
+  "adet": 750,
+  "ekl": 17,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    16
+   ],
+   [
+    2,
+    16,
+    12
+   ],
+   [
+    3,
+    12,
+    9
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    9,
+    "not",
+    "Çekim stüdyoda yapılacak"
+   ]
+  ]
+ },
+ {
+  "id": "demo-008",
+  "ad": "Cam Karaf, Gri",
+  "stok": "DMO-108",
+  "barkod": [
+   "DEMO100007"
+  ],
+  "kat": "Mutfak",
+  "renk": "Gri",
+  "adet": 100,
+  "ekl": 17,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    15
+   ],
+   [
+    2,
+    15,
+    12
+   ],
+   [
+    3,
+    12,
+    8
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-009",
+  "ad": "Yün Battaniye, Bordo",
+  "stok": "DMO-109",
+  "barkod": [
+   "DEMO100008"
+  ],
+  "kat": "Tekstil",
+  "renk": "Bordo",
+  "adet": 100,
+  "ekl": 15,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    15,
+    11
+   ],
+   [
+    2,
+    11,
+    8
+   ],
+   [
+    3,
+    8,
+    4
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    15,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    4,
+    "not",
+    "Açıklama metni hazır"
+   ]
+  ]
+ },
+ {
+  "id": "demo-010",
+  "ad": "Mum Seti, Yeşil",
+  "stok": "DMO-110",
+  "barkod": [
+   "DEMO100009"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 4,
+  "st": 1,
+  "talep": false,
+  "vis": [
+   [
+    1,
+    4,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    4,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    4,
+    "not",
+    "Ölçüler kontrol edilecek"
+   ]
+  ]
+ },
+ {
+  "id": "demo-011",
+  "ad": "Bambu Kesme Tahtası, Siyah",
+  "stok": "DMO-111",
+  "barkod": [
+   "DEMO100010"
+  ],
+  "kat": "Mutfak",
+  "renk": "Siyah",
+  "adet": 100,
+  "ekl": 7,
+  "st": 1,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    7,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    7,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-012",
+  "ad": "Pamuklu Mutfak Havlusu, Krem",
+  "stok": "DMO-112",
+  "barkod": [
+   "DEMO100011"
+  ],
+  "kat": "Tekstil",
+  "renk": "Krem",
+  "adet": 500,
+  "ekl": 9,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    9,
+    3
+   ],
+   [
+    2,
+    3,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    9,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    5,
+    "not",
+    "Çekim stüdyoda yapılacak"
+   ]
+  ]
+ },
+ {
+  "id": "demo-013",
+  "ad": "Seramik Kupa, Krem",
+  "stok": "DMO-113",
+  "barkod": [
+   "DEMO100012"
+  ],
+  "kat": "Mutfak",
+  "renk": "Krem",
+  "adet": 100,
+  "ekl": 14,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    14,
+    0
+   ],
+   [
+    2,
+    0,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    14,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    13,
+    "not",
+    "Paket fotoğrafı eksik"
+   ]
+  ]
+ },
+ {
+  "id": "demo-014",
+  "ad": "Masa Lambası, Mavi",
+  "stok": "DMO-114",
+  "barkod": [
+   "DEMO100013"
+  ],
+  "kat": "Aydınlatma",
+  "renk": "Mavi",
+  "adet": 750,
+  "ekl": 14,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    14,
+    12
+   ],
+   [
+    2,
+    12,
+    1
+   ],
+   [
+    3,
+    1,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    14,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-015",
+  "ad": "Keten Defter, Gri",
+  "stok": "DMO-115",
+  "barkod": [
+   "DEMO100014"
+  ],
+  "kat": "Kırtasiye",
+  "renk": "Gri",
+  "adet": 250,
+  "ekl": 17,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    13
+   ],
+   [
+    2,
+    13,
+    2
+   ],
+   [
+    3,
+    2,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    12,
+    "not",
+    "Ölçüler kontrol edilecek"
+   ]
+  ]
+ },
+ {
+  "id": "demo-016",
+  "ad": "Bez Çanta, Bordo",
+  "stok": "DMO-116",
+  "barkod": [
+   "DEMO100015"
+  ],
+  "kat": "Aksesuar",
+  "renk": "Bordo",
+  "adet": 500,
+  "ekl": 18,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    18,
+    15
+   ],
+   [
+    2,
+    15,
+    14
+   ],
+   [
+    3,
+    14,
+    11
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    18,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    11,
+    "not",
+    "Numune onaylandı"
+   ]
+  ]
+ },
+ {
+  "id": "demo-017",
+  "ad": "Çelik Termos, Yeşil",
+  "stok": "DMO-117",
+  "barkod": [
+   "DEMO100016"
+  ],
+  "kat": "Mutfak",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 14,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    14,
+    10
+   ],
+   [
+    2,
+    10,
+    9
+   ],
+   [
+    3,
+    9,
+    7
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    14,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-018",
+  "ad": "Duvar Saati, Siyah",
+  "stok": "DMO-118",
+  "barkod": [
+   "DEMO100017"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Siyah",
+  "adet": 750,
+  "ekl": 15,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    15,
+    14
+   ],
+   [
+    2,
+    14,
+    13
+   ],
+   [
+    3,
+    13,
+    9
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    15,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    9,
+    "not",
+    "Paket fotoğrafı eksik"
+   ]
+  ]
+ },
+ {
+  "id": "demo-019",
+  "ad": "Ahşap Tepsi, Krem",
+  "stok": "DMO-119",
+  "barkod": [
+   "DEMO100018"
+  ],
+  "kat": "Mutfak",
+  "renk": "Krem",
+  "adet": 250,
+  "ekl": 0,
+  "st": 1,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    0,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    0,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    0,
+    "not",
+    "Açıklama metni hazır"
+   ]
+  ]
+ },
+ {
+  "id": "demo-020",
+  "ad": "Cam Karaf, Mavi",
+  "stok": "DMO-120",
+  "barkod": [
+   "DEMO100019"
+  ],
+  "kat": "Mutfak",
+  "renk": "Mavi",
+  "adet": 250,
+  "ekl": 1,
+  "st": 1,
+  "talep": false,
+  "vis": [
+   [
+    1,
+    1,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    1,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-021",
+  "ad": "Yün Battaniye, Gri",
+  "stok": "DMO-121",
+  "barkod": [
+   "DEMO100020"
+  ],
+  "kat": "Tekstil",
+  "renk": "Gri",
+  "adet": 750,
+  "ekl": 10,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    10,
+    2
+   ],
+   [
+    2,
+    2,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    10,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    6,
+    "not",
+    "Numune onaylandı"
+   ]
+  ],
+  "sorun": "Çekim numunesi hasarlı geldi"
+ },
+ {
+  "id": "demo-022",
+  "ad": "Mum Seti, Bordo",
+  "stok": "DMO-122",
+  "barkod": [
+   "DEMO100021"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Bordo",
+  "adet": 250,
+  "ekl": 9,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    9,
+    4
+   ],
+   [
+    2,
+    4,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    9,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    5,
+    "not",
+    "Çekim stüdyoda yapılacak"
+   ]
+  ]
+ },
+ {
+  "id": "demo-023",
+  "ad": "Bambu Kesme Tahtası, Yeşil",
+  "stok": "DMO-123",
+  "barkod": [
+   "DEMO100022"
+  ],
+  "kat": "Mutfak",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 11,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    11,
+    8
+   ],
+   [
+    2,
+    8,
+    7
+   ],
+   [
+    3,
+    7,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    11,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-024",
+  "ad": "Pamuklu Mutfak Havlusu, Siyah",
+  "stok": "DMO-124",
+  "barkod": [
+   "DEMO100023"
+  ],
+  "kat": "Tekstil",
+  "renk": "Siyah",
+  "adet": 250,
+  "ekl": 13,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    13,
+    9
+   ],
+   [
+    2,
+    9,
+    3
+   ],
+   [
+    3,
+    3,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    13,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    8,
+    "not",
+    "Açıklama metni hazır"
+   ]
+  ]
+ },
+ {
+  "id": "demo-025",
+  "ad": "Seramik Kupa, Siyah",
+  "stok": "DMO-125",
+  "barkod": [
+   "DEMO100024"
+  ],
+  "kat": "Mutfak",
+  "renk": "Siyah",
+  "adet": 500,
+  "ekl": 17,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    13
+   ],
+   [
+    2,
+    13,
+    10
+   ],
+   [
+    3,
+    10,
+    9
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    9,
+    "not",
+    "Ölçüler kontrol edilecek"
+   ]
+  ]
+ },
+ {
+  "id": "demo-026",
+  "ad": "Masa Lambası, Krem",
+  "stok": "DMO-126",
+  "barkod": [
+   "DEMO100025"
+  ],
+  "kat": "Aydınlatma",
+  "renk": "Krem",
+  "adet": 100,
+  "ekl": 18,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    18,
+    14
+   ],
+   [
+    2,
+    14,
+    13
+   ],
+   [
+    3,
+    13,
+    12
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    18,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-027",
+  "ad": "Keten Defter, Mavi",
+  "stok": "DMO-127",
+  "barkod": [
+   "DEMO100026"
+  ],
+  "kat": "Kırtasiye",
+  "renk": "Mavi",
+  "adet": 500,
+  "ekl": 17,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    15
+   ],
+   [
+    2,
+    15,
+    14
+   ],
+   [
+    3,
+    14,
+    11
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    11,
+    "not",
+    "Çekim stüdyoda yapılacak"
+   ]
+  ]
+ },
+ {
+  "id": "demo-028",
+  "ad": "Bez Çanta, Gri",
+  "stok": "DMO-128",
+  "barkod": [
+   "DEMO100027"
+  ],
+  "kat": "Aksesuar",
+  "renk": "Gri",
+  "adet": 750,
+  "ekl": 4,
+  "st": 1,
+  "talep": false,
+  "vis": [
+   [
+    1,
+    4,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    4,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    4,
+    "not",
+    "Paket fotoğrafı eksik"
+   ]
+  ]
+ },
+ {
+  "id": "demo-029",
+  "ad": "Çelik Termos, Bordo",
+  "stok": "DMO-129",
+  "barkod": [
+   "DEMO100028"
+  ],
+  "kat": "Mutfak",
+  "renk": "Bordo",
+  "adet": 250,
+  "ekl": 7,
+  "st": 1,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    7,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    7,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-030",
+  "ad": "Duvar Saati, Yeşil",
+  "stok": "DMO-130",
+  "barkod": [
+   "DEMO100029"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 10,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    10,
+    3
+   ],
+   [
+    2,
+    3,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    10,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    7,
+    "not",
+    "Ölçüler kontrol edilecek"
+   ]
+  ]
+ },
+ {
+  "id": "demo-031",
+  "ad": "Ahşap Tepsi, Siyah",
+  "stok": "DMO-131",
+  "barkod": [
+   "DEMO100030"
+  ],
+  "kat": "Mutfak",
+  "renk": "Siyah",
+  "adet": 250,
+  "ekl": 11,
+  "st": 2,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    11,
+    0
+   ],
+   [
+    2,
+    0,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    11,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    9,
+    "not",
+    "Numune onaylandı"
+   ]
+  ]
+ },
+ {
+  "id": "demo-032",
+  "ad": "Cam Karaf, Krem",
+  "stok": "DMO-132",
+  "barkod": [
+   "DEMO100031"
+  ],
+  "kat": "Mutfak",
+  "renk": "Krem",
+  "adet": 100,
+  "ekl": 17,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    13
+   ],
+   [
+    2,
+    13,
+    1
+   ],
+   [
+    3,
+    1,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-033",
+  "ad": "Yün Battaniye, Mavi",
+  "stok": "DMO-133",
+  "barkod": [
+   "DEMO100032"
+  ],
+  "kat": "Tekstil",
+  "renk": "Mavi",
+  "adet": 500,
+  "ekl": 12,
+  "st": 3,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    12,
+    11
+   ],
+   [
+    2,
+    11,
+    2
+   ],
+   [
+    3,
+    2,
+    null
+   ]
+  ],
+  "kanal": [],
+  "log": [
+   [
+    12,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    10,
+    "not",
+    "Paket fotoğrafı eksik"
+   ]
+  ]
+ },
+ {
+  "id": "demo-034",
+  "ad": "Mum Seti, Gri",
+  "stok": "DMO-134",
+  "barkod": [
+   "DEMO100033"
+  ],
+  "kat": "Dekorasyon",
+  "renk": "Gri",
+  "adet": 750,
+  "ekl": 17,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    17,
+    13
+   ],
+   [
+    2,
+    13,
+    10
+   ],
+   [
+    3,
+    10,
+    6
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    17,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    6,
+    "not",
+    "Açıklama metni hazır"
+   ]
+  ]
+ },
+ {
+  "id": "demo-035",
+  "ad": "Bambu Kesme Tahtası, Bordo",
+  "stok": "DMO-135",
+  "barkod": [
+   "DEMO100034"
+  ],
+  "kat": "Mutfak",
+  "renk": "Bordo",
+  "adet": 250,
+  "ekl": 18,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    18,
+    16
+   ],
+   [
+    2,
+    16,
+    15
+   ],
+   [
+    3,
+    15,
+    13
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    18,
+    "giris",
+    "Ürün eklendi"
+   ]
+  ]
+ },
+ {
+  "id": "demo-036",
+  "ad": "Pamuklu Mutfak Havlusu, Yeşil",
+  "stok": "DMO-136",
+  "barkod": [
+   "DEMO100035"
+  ],
+  "kat": "Tekstil",
+  "renk": "Yeşil",
+  "adet": 250,
+  "ekl": 21,
+  "st": 4,
+  "talep": true,
+  "vis": [
+   [
+    1,
+    21,
+    20
+   ],
+   [
+    2,
+    20,
+    17
+   ],
+   [
+    3,
+    17,
+    15
+   ]
+  ],
+  "kanal": [
+   "b2c",
+   "ty"
+  ],
+  "log": [
+   [
+    21,
+    "giris",
+    "Ürün eklendi"
+   ],
+   [
+    15,
+    "not",
+    "Numune onaylandı"
+   ]
+  ]
+ }
+]
