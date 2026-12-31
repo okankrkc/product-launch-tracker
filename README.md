@@ -1,21 +1,51 @@
 # Product Launch Tracker
 
+Shows which stage every new product is in, how long it has waited and who acts next.
+
 **Okan Karakoç** · [LinkedIn](https://www.linkedin.com/in/okankarakoc/) · [All projects](https://github.com/okankrkc/commerce-toolkit)
 
-Tracks every new product through four stages: entry, photo shoot, images and online launch.
+**[Open the live demo](https://okankrkc.github.io/product-launch-tracker/)**
 
-> 🇹🇷 Ürünün hangi aşamada olduğunu, ne kadar beklediğini ve sıradaki işlemin kimde olduğunu gösterir.
+![Product table with stage indicators and waiting times](screenshots/table.png)
 
-- Clickable summary cards, table view and drag-and-drop Kanban board
-- Waiting time turns yellow, orange and red. Limits can be changed in settings
-- Detail panel with stage durations, owner, links, sales channels, notes and history
-- One-click actions: start, complete, report a problem, send back, add a note, undo
+## Why it exists
 
-Serve the folder and open `index.html`. In this demo `local-store.js` keeps changes in your browser. The first hosted version used a shared database with the same interface.
+New products passed through photo shoots, image editing and online launch, tracked in a wide spreadsheet. The file held the dates but not the answer to the daily question: "What is stuck, and who has it?" Products could wait for days without anyone noticing.
 
-## Notes
+## What I built
 
-- Company names, credentials and business data have been removed. All sample data is fictional.
-- Code comments, identifiers and interface text are in Turkish, as in the original project.
-- Requirements, business rules and testing by Okan Karakoç. Code developed with Claude (AI).
+- Four stages, with waiting time that turns yellow, orange and red
+- Late products always at the top
+- Table and drag-and-drop Kanban views
+- Quick actions with undo, notes, problem reports and full history
+
+![Kanban board by stage](screenshots/kanban.png)
+
+![Product detail panel](screenshots/detail.png)
+
+## What changed along the way
+
+The first design had small stage dots that people had to learn. They were replaced with labeled icons. The tool also moved from a hosted prototype to the team's own spreadsheet, because that was where everyone already worked.
+
+## Limits and next steps
+
+- **This is the first version.** The later spreadsheet version, with login and email, is not in this repository.
+- **Demo storage.** Changes stay in your browser. A team needs a shared database.
+- **One fixed process.** Stages are written in the code. Letting teams edit them would make it useful elsewhere.
+
+## Türkçe hikâye
+
+Yeni ürünler fotoğraf, görsel ve online açılış aşamalarından geçiyor, hepsi geniş bir Excel'de tutuluyordu. Tarihler vardı ama "ne takıldı, kimde bekliyor?" sorusunun cevabı yoktu. Bu panel yalnızca o soruya cevap vermek için yapıldı.
+
+## Technical notes
+
+Plain JavaScript with no build step. `local-store.js` replaces the hosted database for the demo. Serve the folder with any static server.
+
+Built in December 2026.
+
+## About this repository
+
+- Brand names, credentials and business data have been removed. Products, prices and people are fictional, and product photos are replaced with drawings.
+- Interface text and code comments are in Turkish, as in the original.
+- I defined the need, the rules and the priorities, reviewed each version and made the decisions. Code and visuals were developed with Claude (AI).
 - No license is granted yet. Please contact me before reusing the code.
